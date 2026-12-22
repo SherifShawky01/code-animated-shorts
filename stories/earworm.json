@@ -1,0 +1,14 @@
+{
+  "title": "Why a song gets stuck in your head",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "scenes": [
+    {"text": "Nine hours! This song has been stuck in your head for nine hours!"},
+    {"text": "It's called an earworm. And about nine in ten people get one every week."},
+    {"text": "Here's why. When the music stops, your brain keeps playing. It sings the next line by itself."},
+    {"text": "But it only knows the catchy part. So it hits the end, jumps back, and loops. Loops. Loops!"},
+    {"text": "So here's one trick. Play the whole song to the very end, and let your brain finish it."},
+    {"text": "Or chew gum! Seriously. In one study, chewing kept the inner voice too busy to sing."},
+    {"text": "Ah, silence. Wait. Do you hear that? Oh no! Follow for more secrets about your brain."}
+  ]
+}

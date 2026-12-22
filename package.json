@@ -1,0 +1,22 @@
+{
+  "name": "code-animated-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vertical short videos drawn entirely in code with React, Three.js and canvas",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "audio": "sh audio.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "@react-three/fiber": "8.17.10",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547",
+    "three": "0.170.0"
+  },
+  "devDependencies": { "@types/three": "0.170.0", "@types/react": "18.3.12", "typescript": "5.6.3" }
+}
